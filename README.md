@@ -14,7 +14,7 @@
 
 <br />
 
-> **System Administrator & Computer Engineering Student**
+> **Jr. System Administrator & Computer Engineering Student**
 >
 > I am an aspiring engineer passionate about system administration, virtualization, network security, and automation. I enjoy managing complex IT infrastructures and experimenting with new technologies in my own Home Lab environment.
 
@@ -22,11 +22,11 @@
 
 ### 🚀 About Me
 
-I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I work as a System Administration Assistant at **Tetra HGS**. I balance managing enterprise-level systems with active leadership roles in academic communities like IEEE.
+I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I work as a **Jr. System Administrator** at **Tetra HGS Elektronik Sistemleri A.Ş.**, Türkiye's largest HGS company. I balance managing enterprise-level systems with active leadership roles in academic communities like IEEE.
 
 * 🔭 I’m currently working on: **My Comprehensive Home Lab (Proxmox, Wazuh, OPNsense)** and **CENG 497 — Campus Fix**.
 * 🌱 I’m currently learning: **Hybrid Cloud Management, Advanced Network Security**.
-* 🎓 Education: **University of Turkish Aeronautical Association** - Computer Engineering.
+* 🎓 Education: **University of Turkish Aeronautical Association (UTAA)** — B.Eng. Computer Engineering *(2023 - Present)*.
 * ⚡ Fun fact: I have a keen interest in vintage hardware and server architectures.
 
 ---
@@ -57,25 +57,26 @@ I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I wo
 
 ### 💼 Experience
 
-**System Administration Assistant @ Tetra HGS Elektronik Sistemleri** _(Jan 2025 - Present)_
-* Installation and management of Dell PowerEdge and HP ProLiant servers.
-* Management of Proxmox, VMware vCenter, and ESXi environments.
-* Deployment of monitoring infrastructures using Nagios XI and Zabbix.
-* Ensuring data security and recovery with Veeam Backup.
-* Microsoft Exchange installation and NTP server configuration.
+**Jr. System Administrator @ Tetra HGS Elektronik Sistemleri A.Ş.** _(Jan 2025 - Present · Ankara)_
+* OS systems and service management across Windows Server, Ubuntu, and Debian.
+* Installation and management of **Dell PowerEdge**, **HP ProLiant** servers, data center switches, and storage systems (**Dell EMC**, **IBM Flash**).
+* Virtualization administration with **Proxmox VE**, **VMware vCenter**, and **ESXi**.
+* Monitoring infrastructure deployment with **Nagios XI** and **Zabbix**.
+* Backup and recovery operations using **Veeam Backup**.
+* **Active Directory** management (user lifecycle, GPO, FTP, PowerShell automation), Linux scripting, Microsoft Exchange, and NTP server deployment.
 
-**System Administration Intern @ Tetra HGS Elektronik Sistemleri** _(Jan 2024 - Dec 2024)_
-* System management for Windows Server and Linux (Ubuntu/Debian).
-* Active Directory management and process automation via PowerShell scripts.
+**Intern System Administrator @ Tetra HGS Elektronik Sistemleri A.Ş.** _(Jan 2024 - Dec 2024 · Ankara)_
+* OS and service management (Windows Server, Ubuntu, Debian) and VMware vCenter/ESXi operations.
+* Monitoring with Nagios XI and Active Directory management with PowerShell automation.
 
 ---
 
 ### 🏗️ Featured Projects
 
-#### 🏠 [Home Lab Environment](https://zabbix.gokberkceviker.com.tr)
-A dynamic laboratory environment I built at home to simulate enterprise-grade IT infrastructure.
-* **Tech Stack:** Proxmox VE, VMware ESXi, OPNsense, Wazuh, Cloudflare Zero Trust, Docker.
-* **Goal:** Enhancing practical skills in system administration, network security, and automation.
+#### 🏠 [Home Lab Environment](https://zabbix.gokberkceviker.com.tr) _(Mar 2025 - Present)_
+A dynamic laboratory environment simulating enterprise-grade IT infrastructure.
+* **Tech Stack:** Proxmox VE, VMware ESXi, OPNsense, Wazuh, Cloudflare Zero Trust, Docker, Windows Server, Ubuntu/Debian/CentOS/RHEL.
+* **Services:** Active Directory (GPO), Nagios Core, Zabbix, RDP, FTP, NTP, KMS.
 
 #### 🔄 [failsafe-lxc](https://github.com/Mrcev/failsafe-lxc)
 Dynamic Multi-WAN failover script for Linux/LXC.
@@ -85,6 +86,10 @@ Dynamic Multi-WAN failover script for Linux/LXC.
 #### 🏫 [Campus Fix (CENG 497)](https://github.com/umutsazci/campus-facility-issue-reporting-system)
 Safety-first campus facility issue reporting system built as a team project (`boraumut`).
 * Contributing scope & process models, KVKK/privacy & adoption risk tracking, C4/design class architecture, and zero-dependency Node.js core modules.
+
+#### 🔐 RFID-Based Door Security System _(Sep 2024 - Jan 2025)_
+Contactless clubroom access control built within IEEE RAS at UTAA.
+* **Tech Stack:** Arduino Mega, RC522 RFID module, 16x2 LCD, C/C++.
 
 #### 🌐 [IEEE THKU Website](https://ieeethku.com.tr)
 Maintenance and development of the official website for the THK University IEEE Student Branch.
@@ -98,14 +103,15 @@ Maintenance and development of the official website for the THK University IEEE 
 
 ### 🎓 Community & Leadership
 
-* **Acting University Student Representative** - THK University
-* **Vice Chair** - IEEE THKU
-* **Chair** - IEEE Robotics and Automation Society
-* **Co-Leader** - MAKERLAB Hardware Team
+* **Acting University Student Representative** — THK University
+* **Vice Chair** — IEEE UTAA *(2025 - Present)*
+* **Co-Leader** — MAKERLAB UTAA Hardware Team *(2025 - Present)*
+* **Chair** — IEEE Robotics and Automation Society *(2024 - 2025)*
+* **Translator & Editor** — BKFT
 
 ---
 
 <div align="center">
   <p><i>"Always learning, always building."</i></p>
-  <img src="https://komarev.com/ghpvc/?username=Mrcev&style=flat-square&color=blue" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=gokberkceviker&style=flat-square&color=blue" alt="Profile views" />
 </div>
