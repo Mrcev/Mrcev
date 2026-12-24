@@ -24,7 +24,7 @@
 
 I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I work as a System Administration Assistant at **Tetra HGS**. I balance managing enterprise-level systems with active leadership roles in academic communities like IEEE.
 
-* 🔭 I’m currently working on: **My Comprehensive Home Lab (Proxmox, Wazuh, OPNsense)**.
+* 🔭 I’m currently working on: **My Comprehensive Home Lab (Proxmox, Wazuh, OPNsense)** and **CENG 497 — Campus Fix**.
 * 🌱 I’m currently learning: **Hybrid Cloud Management, Advanced Network Security**.
 * 🎓 Education: **University of Turkish Aeronautical Association** - Computer Engineering.
 * ⚡ Fun fact: I have a keen interest in vintage hardware and server architectures.
@@ -42,6 +42,15 @@ I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I wo
 | ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![OPNsense](https://img.shields.io/badge/OPNsense-DB4D3F?style=flat-square&logo=opnsense&logoColor=white) | ![Veeam](https://img.shields.io/badge/Veeam-00B336?style=flat-square&logo=veeam&logoColor=white) |
 | ![Linux](https://img.shields.io/badge/Linux_Shell-FCC624?style=flat-square&logo=linux&logoColor=black) | ![HPE](https://img.shields.io/badge/HPE_VM_Essentials-01A982?style=flat-square&logo=hewlettpackardenterprise&logoColor=white) | ![Wazuh](https://img.shields.io/badge/Wazuh-00AEEF?style=flat-square&logo=wazuh&logoColor=white) | ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
 
+<br />
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
 </div>
 
 ---
@@ -49,7 +58,7 @@ I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I wo
 ### 💼 Experience
 
 **System Administration Assistant @ Tetra HGS Elektronik Sistemleri** _(Jan 2025 - Present)_
-* Installation and management of Dell Poweredge and HP Proliant servers.
+* Installation and management of Dell PowerEdge and HP ProLiant servers.
 * Management of Proxmox, VMware vCenter, and ESXi environments.
 * Deployment of monitoring infrastructures using Nagios XI and Zabbix.
 * Ensuring data security and recovery with Veeam Backup.
@@ -68,9 +77,22 @@ A dynamic laboratory environment I built at home to simulate enterprise-grade IT
 * **Tech Stack:** Proxmox VE, VMware ESXi, OPNsense, Wazuh, Cloudflare Zero Trust, Docker.
 * **Goal:** Enhancing practical skills in system administration, network security, and automation.
 
+#### 🔄 [failsafe-lxc](https://github.com/Mrcev/failsafe-lxc)
+Dynamic Multi-WAN failover script for Linux/LXC.
+* Automatically detects gateways and manages routing with zero-downtime monitoring.
+* **Tech Stack:** Shell, Linux networking.
+
+#### 🏫 [Campus Fix (CENG 497)](https://github.com/umutsazci/campus-facility-issue-reporting-system)
+Safety-first campus facility issue reporting system built as a team project (`boraumut`).
+* Contributing scope & process models, KVKK/privacy & adoption risk tracking, C4/design class architecture, and zero-dependency Node.js core modules.
+
 #### 🌐 [IEEE THKU Website](https://ieeethku.com.tr)
 Maintenance and development of the official website for the THK University IEEE Student Branch.
 * Digital management of archives and information for 10+ active committees.
+
+#### 📦 Other Public Repositories
+* [Voleybol-Proje](https://github.com/Mrcev/Voleybol-Proje) — TypeScript
+* [DB-PROJECT](https://github.com/Mrcev/DB-PROJECT) — Student Record System (Java)
 
 ---
 
@@ -85,5 +107,5 @@ Maintenance and development of the official website for the THK University IEEE 
 
 <div align="center">
   <p><i>"Always learning, always building."</i></p>
-  <img src="https://komarev.com/ghpvc/?username=gokberkceviker&style=flat-square&color=blue" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Mrcev&style=flat-square&color=blue" alt="Profile views" />
 </div>
