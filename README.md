@@ -14,37 +14,37 @@
 
 <br />
 
-> **Jr. System Administrator & Computer Engineering Student**
+> **Jr. System Administrator & Computer Engineering Student (4th Year)**
 >
-> I am an aspiring engineer passionate about system administration, virtualization, network security, and automation. I enjoy managing complex IT infrastructures and experimenting with new technologies in my own Home Lab environment.
+> Passionate about virtualization, networking, cloud-native infrastructure, and reliable systems. I like fixing things before they break.
 
 ---
 
 ### 🚀 About Me
 
-I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I work as a **Jr. System Administrator** at **Tetra HGS Elektronik Sistemleri A.Ş.**, Türkiye's largest HGS company. I balance managing enterprise-level systems with active leadership roles in academic communities like IEEE.
+I am a 4th-year **Computer Engineering** student at **University of Turkish Aeronautical Association (UTAA)** in Ankara, Türkiye. I previously worked in system administration at **Tetra HGS**, Türkiye's largest ETC company, and completed infrastructure-focused roles across aviation IT (**TAV Airports**), public sector IT (**Ministry of Justice — BİGM**), and academic IT (**THK University**).
 
-* 🔭 I’m currently working on: **My Comprehensive Home Lab (Proxmox, Wazuh, OPNsense)** and **CENG 497 — Campus Fix**.
-* 🌱 I’m currently learning: **Hybrid Cloud Management, Advanced Network Security**.
-* 🎓 Education: **University of Turkish Aeronautical Association (UTAA)** — B.Eng. Computer Engineering *(2023 - Present)*.
+* 🔭 I’m currently working on: **Home Lab (Proxmox, Wazuh, OPNsense)** and **CENG 497 — Campus Fix**.
+* 🌱 I’m currently exploring: **Red Hat OpenShift, Kubernetes, Hybrid Cloud & Network Security**.
+* 🎓 Education: **Türk Hava Kurumu Üniversitesi** — B.Eng. Computer Engineering *(2023 – Present, 4th Year)*.
 * ⚡ Fun fact: I have a keen interest in vintage hardware and server architectures.
 
 ---
 
-### 🛠️ Skills & Tools
+### 🛠️ Technical Expertise
 
 <div align="center">
 
-| **System & OS** | **Virtualization & Cloud** | **Network & Security** | **Monitoring & Backup** |
+| **Virtualization & Cloud** | **Systems & OS** | **Backup & Security** | **Monitoring & Automation** |
 | :---: | :---: | :---: | :---: |
-| ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white) | ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) | ![Cisco](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white) | ![Nagios](https://img.shields.io/badge/Nagios_XI-231F20?style=flat-square&logo=nagios&logoColor=white) |
-| ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | ![VMware](https://img.shields.io/badge/VMware_ESXi-607078?style=flat-square&logo=vmware&logoColor=white) | ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) | ![Zabbix](https://img.shields.io/badge/Zabbix-D60000?style=flat-square&logo=zabbix&logoColor=white) |
-| ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![OPNsense](https://img.shields.io/badge/OPNsense-DB4D3F?style=flat-square&logo=opnsense&logoColor=white) | ![Veeam](https://img.shields.io/badge/Veeam-00B336?style=flat-square&logo=veeam&logoColor=white) |
-| ![Linux](https://img.shields.io/badge/Linux_Shell-FCC624?style=flat-square&logo=linux&logoColor=black) | ![HPE](https://img.shields.io/badge/HPE_VM_Essentials-01A982?style=flat-square&logo=hewlettpackardenterprise&logoColor=white) | ![Wazuh](https://img.shields.io/badge/Wazuh-00AEEF?style=flat-square&logo=wazuh&logoColor=white) | ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
+| ![VMware](https://img.shields.io/badge/VMware_vSphere-607078?style=flat-square&logo=vmware&logoColor=white) | ![Linux](https://img.shields.io/badge/RHEL_/_Debian_/_Ubuntu-FCC624?style=flat-square&logo=linux&logoColor=black) | ![Veeam](https://img.shields.io/badge/Veeam_B%26R-00B336?style=flat-square&logo=veeam&logoColor=white) | ![Zabbix](https://img.shields.io/badge/Zabbix-D60000?style=flat-square&logo=zabbix&logoColor=white) |
+| ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) | ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white) | ![OPNsense](https://img.shields.io/badge/OPNsense-DB4D3F?style=flat-square&logo=opnsense&logoColor=white) | ![Nagios](https://img.shields.io/badge/Nagios_XI-231F20?style=flat-square&logo=nagios&logoColor=white) |
+| ![OpenShift](https://img.shields.io/badge/Red_Hat_OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white) | ![Active Directory](https://img.shields.io/badge/AD_/_LDAPS_/_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white) | ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-00AEEF?style=flat-square&logo=wazuh&logoColor=white) | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) |
+| ![Nutanix](https://img.shields.io/badge/Nutanix-024DA1?style=flat-square&logo=nutanix&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![WireGuard](https://img.shields.io/badge/WireGuard_/_Tailscale-88171A?style=flat-square&logo=wireguard&logoColor=white) | ![Python](https://img.shields.io/badge/Python_/_Bash-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 <br />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -55,59 +55,50 @@ I am a **Computer Engineering** student based in Ankara, Turkey. Currently, I wo
 
 ---
 
-### 💼 Experience
+### 💼 Professional Experience
 
-**Jr. System Administrator @ Tetra HGS Elektronik Sistemleri A.Ş.** _(Jan 2025 - Present · Ankara)_
-* OS systems and service management across Windows Server, Ubuntu, and Debian.
-* Installation and management of **Dell PowerEdge**, **HP ProLiant** servers, data center switches, and storage systems (**Dell EMC**, **IBM Flash**).
-* Virtualization administration with **Proxmox VE**, **VMware vCenter**, and **ESXi**.
-* Monitoring infrastructure deployment with **Nagios XI** and **Zabbix**.
-* Backup and recovery operations using **Veeam Backup**.
-* **Active Directory** management (user lifecycle, GPO, FTP, PowerShell automation), Linux scripting, Microsoft Exchange, and NTP server deployment.
+**Intern @ TAV Airports** _(Aug 2026 – Sep 2026 · Istanbul, Türkiye)_
+* Aviation IT & global airport systems: VMware vSphere ESXi 6.0.7 → 7.0.3 upgrades, vCenter (OVA/GOVC), Proxmox VE & PBS, Red Hat OpenShift cluster deployment, Veeam B&R 13.1.
+* LDAPS & Microsoft Entra ID integration, OPNsense VLAN/DNS rules, RHEL 9.8/10 bare-metal testing, 4me PowerShell automation, and ARM Zabbix agent builds.
 
-**Intern System Administrator @ Tetra HGS Elektronik Sistemleri A.Ş.** _(Jan 2024 - Dec 2024 · Ankara)_
-* OS and service management (Windows Server, Ubuntu, Debian) and VMware vCenter/ESXi operations.
-* Monitoring with Nagios XI and Active Directory management with PowerShell automation.
+**Intern @ Adalet Bakanlığı Bilgi İşlem Genel Müdürlüğü (BİGM)** _(Jul 2026 – Aug 2026 · Ankara / Istanbul, Türkiye)_
+* Government & public sector IT: Proxmox VE cluster management with IPMI hardware watchdog fencing, multi-node Kubernetes (Rancher, Helm, Envoy), Windows Server & Debian.
+
+**Student Assistant @ Türk Hava Kurumu Üniversitesi** _(Apr 2026 – Jul 2026 · Ankara, Türkiye)_
+* Higher education / academic IT support and infrastructure operations.
+
+**System Administration Assistant @ Tetra HGS Electronic Systems Inc.** _(Jan 2024 – Apr 2026 · Ankara, Türkiye)_
+* Enterprise infrastructure operations at Türkiye's largest ETC company: Windows Server, Ubuntu/Debian, VMware vCenter/ESXi, Proxmox, Dell PowerEdge & HP ProLiant, Veeam, Nagios XI, Zabbix, Active Directory & PowerShell automation.
 
 ---
 
 ### 🏗️ Featured Projects
 
-#### 🏠 [Home Lab Environment](https://zabbix.gokberkceviker.com.tr) _(Mar 2025 - Present)_
-A dynamic laboratory environment simulating enterprise-grade IT infrastructure.
-* **Tech Stack:** Proxmox VE, VMware ESXi, OPNsense, Wazuh, Cloudflare Zero Trust, Docker, Windows Server, Ubuntu/Debian/CentOS/RHEL.
-* **Services:** Active Directory (GPO), Nagios Core, Zabbix, RDP, FTP, NTP, KMS.
+#### 🏠 [Home Lab Environment](https://zabbix.gokberkceviker.com.tr)
+Dynamic laboratory environment simulating enterprise-grade IT infrastructure.
+* **Tech Stack:** Proxmox VE, VMware ESXi, OPNsense, Wazuh, Cloudflare Zero Trust, Docker.
 
 #### 🔄 [failsafe-lxc](https://github.com/Mrcev/failsafe-lxc)
-Dynamic Multi-WAN failover script for Linux/LXC.
-* Automatically detects gateways and manages routing with zero-downtime monitoring.
-* **Tech Stack:** Shell, Linux networking.
+Dynamic Multi-WAN failover script for Linux/LXC with automatic gateway detection and zero-downtime monitoring.
 
 #### 🏫 [Campus Fix (CENG 497)](https://github.com/umutsazci/campus-facility-issue-reporting-system)
-Safety-first campus facility issue reporting system built as a team project (`boraumut`).
-* Contributing scope & process models, KVKK/privacy & adoption risk tracking, C4/design class architecture, and zero-dependency Node.js core modules.
+Safety-first campus facility issue reporting system (`boraumut` team project) — scope & process models, KVKK/privacy & adoption risk tracking, C4/design class architecture, and zero-dependency Node.js core modules.
 
-#### 🔐 RFID-Based Door Security System _(Sep 2024 - Jan 2025)_
-Contactless clubroom access control built within IEEE RAS at UTAA.
-* **Tech Stack:** Arduino Mega, RC522 RFID module, 16x2 LCD, C/C++.
-
-#### 🌐 [IEEE THKU Website](https://ieeethku.com.tr)
-Maintenance and development of the official website for the THK University IEEE Student Branch.
-* Digital management of archives and information for 10+ active committees.
-
-#### 📦 Other Public Repositories
-* [Voleybol-Proje](https://github.com/Mrcev/Voleybol-Proje) — TypeScript
-* [DB-PROJECT](https://github.com/Mrcev/DB-PROJECT) — Student Record System (Java)
+#### 🧩 Other Notable Projects
+* **Containerized Survey Infrastructure** — Self-hosted data collection platform for strict institutional privacy requirements.
+* **NovZon & AniZon** — Interactive digital storytelling and video ecosystem.
+* **RFID-Based Door Security System** — Arduino Mega + RC522 access control built for IEEE RAS.
+* **[IEEE THKU Official Website](https://ieeethku.com.tr)** — Maintenance and modernization for 10+ active committees.
+* **[Voleybol-Proje](https://github.com/Mrcev/Voleybol-Proje)** *(TypeScript)* · **[DB-PROJECT](https://github.com/Mrcev/DB-PROJECT)** *(Java)*
 
 ---
 
 ### 🎓 Community & Leadership
 
-* **Acting University Student Representative** — THK University
-* **Vice Chair** — IEEE UTAA *(2025 - Present)*
-* **Co-Leader** — MAKERLAB UTAA Hardware Team *(2025 - Present)*
-* **Chair** — IEEE Robotics and Automation Society *(2024 - 2025)*
-* **Translator & Editor** — BKFT
+* **Chair of Audit and Supervisory Board** — IEEE THKÜ Student Branch *(Nov 2023 – Present · +5 earlier leadership roles)*
+* **Hardware Team Co-Leader** — MAKERLAB UTAA *(Jan 2025 – Jan 2026)*
+* **Project Lead** — Çelikkubbe & MERGEN Autonomous Defense Turret *(2024)*
+* **Translator and Editor** — BKFT *(2023)*
 
 ---
 
